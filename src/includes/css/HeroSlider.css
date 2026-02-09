@@ -1,0 +1,87 @@
+/* Hero Slider container */
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 92vh;
+  overflow: hidden;
+}
+
+/* Background image */
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay content */
+.hero-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* left side text */
+  padding-left: 5%;
+  background: rgba(0, 0, 0, 0.4); /* subtle dark overlay */
+}
+
+/* Hero text */
+.hero-text h2 {
+  color: #7afa02;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-text h1 {
+  color: #ffb875;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.hero-text p {
+  color: #f0f0f0;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 4rem;
+}
+
+.btn.primary-btn {
+  background: hsl(2, 98%, 50%);
+  color: #fff;
+  height: 45px;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn.primary-btn:hover {
+  opacity: 0.85;
+}
+
+.btn.secondary-btn {
+  background: red;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.btn.secondary-btn:hover {
+  background: #fff;
+  color: #007aff;
+}
